@@ -28,8 +28,10 @@
 - Auto-Agent预测：个性化内容创作与智能剪辑
 
 ### [第四章：本地生活服务](chapter04_local_services.md)
-**核心企业**：美团、DoorDash、Ele.me、Uber Eats、Instacart
+**核心企业**：美团、美团闪购、盒马鲜生、DoorDash、Ele.me、Uber Eats、Instacart
 - 外卖配送网络优化
+- 即时零售与前置仓模式（美团闪购、盒马）
+- 线上线下一体化（盒马X会员店）
 - 商家赋能与数字化转型
 - 会员体系与用户粘性
 - Auto-Agent预测：智能调度与需求预测
