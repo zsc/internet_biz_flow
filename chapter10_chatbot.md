@@ -26,7 +26,7 @@
 │      ↓                    ↓                                      │
 │  ┌─────────┐      ┌──────────────┐      ┌──────────────┐      │
 │  │消费订阅│      │  API计费     │      │  企业方案   │      │
-│  │ $20/月 │      │ Token计费    │      │ 定制部署    │      │
+│  │ ¥144/月 │      │ Token计费    │      │ 定制部署    │      │
 │  └─────────┘      └──────────────┘      └──────────────┘      │
 │                                                                  │
 │                     基础设施层                                   │
@@ -38,7 +38,7 @@
 │  └───────────────────────────────────────────────────────┘     │
 └──────────────────────────────────────────────────────────────────┘
 
-资金流向: ───$──→    数据流向: ---D-->    服务流向: ···S···>
+资金流向: ───¥──→    数据流向: ---D-->    服务流向: ···S···>
 ```
 
 ### 主要玩家定位
@@ -53,9 +53,9 @@
 
 | 公司 | 消费订阅 | API收入 | 企业方案 | 其他收入 |
 |------|----------|---------|----------|----------|
-| OpenAI | ChatGPT Plus ($20/月)<br>ChatGPT Team ($25/人/月) | GPT-4 API<br>$0.03/1K tokens | ChatGPT Enterprise<br>定制定价 | 微软分成<br>Azure OpenAI |
-| Anthropic | Claude Pro ($20/月) | Claude API<br>$0.015/1K tokens | Claude for Business | AWS Bedrock分成 |
-| Google | Gemini Advanced ($19.99/月) | Gemini API<br>免费层+付费 | Workspace AI | GCP集成 |
+| OpenAI | ChatGPT Plus (¥144/月)<br>ChatGPT Team (¥180/人/月) | GPT-4 API<br>¥0.22/1K tokens | ChatGPT Enterprise<br>定制定价 | 微软分成<br>Azure OpenAI |
+| Anthropic | Claude Pro (¥144/月) | Claude API<br>¥0.11/1K tokens | Claude for Business | AWS Bedrock分成 |
+| Google | Gemini Advanced (¥144/月) | Gemini API<br>免费层+付费 | Workspace AI | GCP集成 |
 | 百度 | 文心一言会员 (¥59.9/月) | 千帆大模型平台 | 行业解决方案 | 智能云收入 |
 | 阿里 | 通义会员 | 模型服务API | 钉钉AI | 阿里云集成 |
 
@@ -86,8 +86,8 @@
 
 ### 2.3 盈利能力预测
 
-- **OpenAI**: 2024年收入预计$20亿，仍处亏损（高研发投入）
-- **Anthropic**: 收入快速增长，预计2024年达$8.5亿
+- **OpenAI**: 2024年收入预计¥144亿，仍处亏损（高研发投入）
+- **Anthropic**: 收入快速增长，预计2024年达¥61亿
 - **国内厂商**: 依托云业务协同，整体盈利压力较小
 
 ## 三、用户交互流程
